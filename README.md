@@ -44,7 +44,7 @@ Uygulama, Unity ve C# ile geliştirilmiş olup Node.js tabanlı REST API ve Turs
 - GitHub
 
 ## 🏗️ Proje Mimarisi
-
+```text
 ┌─────────────────────┐
 │    Unity Mobile     │
 │       App           │
