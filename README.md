@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 📚 KPSS Takip Uygulaması
 
 KPSS'ye hazırlanan kullanıcıların ders ve konu ilerlemelerini takip edebilmesi amacıyla geliştirilmiş mobil çalışma takip uygulamasıdır.
@@ -46,7 +45,6 @@ Uygulama, Unity ve C# ile geliştirilmiş olup Node.js tabanlı REST API ve Turs
 
 ## 🏗️ Proje Mimarisi
 
-```text
 ┌─────────────────────┐
 │    Unity Mobile     │
 │       App           │
